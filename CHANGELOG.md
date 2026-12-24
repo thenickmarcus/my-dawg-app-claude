@@ -1,5 +1,13 @@
 # Changelog (Claude development repository)
 
+## DAWG art, second version (feature/dawg-ai-mascot, awaiting approval)
+
+- Homepage DAWG replaced with the realistic artwork Nick supplied.
+- Talk to DAWG now changes his expression to match the topic: confident, focused, encouraging or excited.
+- Nike marks removed from the sneakers in the web image. The sneaker shape itself still resembles an Air Jordan 1 and the watch resembles an Apple Watch. Replace both before a paid release.
+- `concept/full-body.jpg`, `concept/turnaround.jpg` and `model/dawg.glb` still show the first version.
+- Conversations are still sample lines, not live AI.
+
 ## feature/dawg-ai-mascot, December 24, 2026. Concept, waiting for approval
 - Base: ChatGPT v1.9.0 `index.html` (its commit fa02f94), copied for reference. ChatGPT's repository was only read.
 - DAWG added to the Home hero with a "Talk to DAWG" preview. Sample lines only, clearly labeled. No AI, no accounts, no data sent.
