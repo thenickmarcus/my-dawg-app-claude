@@ -1,5 +1,15 @@
 # Changelog (Claude development repository)
 
+
+## 1.13.0 (Directive 005, December 24, 2026)
+- Basketball Academy: 236 entries in 20 topics, search, letters, saved and recent entries, flashcards that space themselves out, 177 questions of six kinds, five levels with tests.
+- War Room: 28 animated plays and defenses, a personal playbook and a drawing board.
+- Scouting Lab: 17 stats with their formula and limits, scouting reports, film study compared with official numbers.
+- Daily Lab: 56 exercises, 20 workouts from 5 to 30 minutes, equipment, low impact and seated settings, a workout player, morning and evening lists.
+- Basketball IQ on the player card. It counts answers, never reading.
+- DAWG explains Academy terms and suggests what to study from records, using rules. It is not live AI.
+- Fixed: a goal measured in makes was scored as training if its plan mentioned practice.
+
 ## Release v1.2.0 candidate, December 24, 2026. Awaiting approval, not released to production
 "v1.2.0" is the release name in Directive 002. Engineering builds keep counting up from 1.8.1, so nothing looks older than it is.
 
