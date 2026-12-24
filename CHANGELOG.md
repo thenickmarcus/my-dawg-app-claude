@@ -1,5 +1,8 @@
 # Changelog (Claude development repository)
 
+## December 23, 2026
+- Added STATUS.md so both developers can see the current state. No app files changed.
+
 ## v1.8.1, December 23, 2026. Approved for this repository, not released to production
 ### Fixed (audit items 1 to 5)
 - **Number boxes:** the rest of them, including weekly targets and food amounts. A player who types 3 training days now gets 3.
