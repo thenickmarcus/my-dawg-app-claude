@@ -1,7 +1,17 @@
 # Changelog (Claude development repository)
 
-## feature/planner-scorecard, December 23, 2026. Not approved for release
-Requested by Nick Marcus before Directive 001. Built on production v1.7.1. Home and the bottom bar are unchanged.
+## v1.8.1, December 23, 2026. Approved for this repository, not released to production
+### Fixed (audit items 1 to 5)
+- **Number boxes:** the rest of them, including weekly targets and food amounts. A player who types 3 training days now gets 3.
+- **Sample body numbers:** new players start with blank measurements and no jersey number. Players who never changed the sample numbers have them cleared. Numbers a player entered stay.
+- **Results count:** Drill Architect and Pressure Lab results now count in weekly totals, charts, challenges and the scorecard, including results saved before this fix.
+- **Two tabs:** each tab takes in what the other saved, so nothing is erased.
+- **Damaged records:** good entries are kept, sample goals never replace them, and the player is told and can save the damaged copy.
+- The microphone button has a name for screen readers.
+- 6 new automated tests, 82 in total.
+
+## v1.8.0, December 23, 2026. Approved for this repository, not released to production
+Built on production v1.7.1. Home and the bottom bar are unchanged.
 
 ### Added
 - **Planner:** week and month calendar, repeating plans, overlap warnings, tasks with three priority levels and five kinds (School, Basketball, Work, Life, Career skills), "Find time", and hours by kind.
@@ -14,5 +24,5 @@ Requested by Nick Marcus before Directive 001. Built on production v1.7.1. Home 
 - Shuttle diagrams show every cone.
 - The test alert no longer tells the player to lock the phone (test version only).
 
-## main, December 23, 2026
+## Baseline, December 23, 2026
 - Started as an exact copy of production, with its full history (commit 33aea74).
