@@ -1,5 +1,11 @@
 # Changelog (Claude development repository)
 
+## feature/dawg-ai-mascot, December 24, 2026. Concept, waiting for approval
+- Base: ChatGPT v1.9.0 `index.html` (its commit fa02f94), copied for reference. ChatGPT's repository was only read.
+- DAWG added to the Home hero with a "Talk to DAWG" preview. Sample lines only, clearly labeled. No AI, no accounts, no data sent.
+- `index.html` differs from ChatGPT's by two added lines that load `dawg/dawg.css` and `dawg/dawg.js`. Between 701 and 1340 px wide, the headline is smaller and the "Tell your DAWG" button moves down so DAWG does not cover them.
+- Concept art, transparent character, 3D model and `dawg/ARCHITECTURE.md`. Made with free software; no paid services used.
+
 ## December 23, 2026
 - Added STATUS.md so both developers can see the current state. No app files changed.
 

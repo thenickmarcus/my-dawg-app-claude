@@ -1,0 +1,28 @@
+/* DAWG in the hero. Loaded beside the app, so the approved design underneath is not edited. */
+.scene.has-dawg{overflow:hidden}
+.dawg-fig{position:absolute;z-index:1;pointer-events:none;bottom:-22%;right:205px;height:119%;aspect-ratio:var(--dawg-ratio,.74);transform-origin:50% 100%}
+.dawg-fig:before{content:"";position:absolute;inset:4% -18% 10%;background:radial-gradient(ellipse at 55% 42%,#4ea8ee66,#2b6ea833 45%,transparent 70%);filter:blur(6px)}
+.dawg-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(-14px 10px 18px #02070fb8)}
+.dawg-fig .shut{opacity:0}.dawg-fig.blink .shut{opacity:1}
+.dawg-floor{position:absolute;z-index:0;inset:auto 0 0 0;height:34%;background:linear-gradient(transparent,#050c17cc);pointer-events:none}
+.dawg-talk{position:absolute;z-index:3;right:20px;bottom:22px;width:210px;display:grid;gap:9px}
+.dawg-say{position:relative;margin:0;padding:12px 14px;border-radius:14px;border:1px solid #6fa8d866;background:#0d1e33c7;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#eef5fc;font-size:14px;line-height:1.45}
+.dawg-say:before{content:"";position:absolute;left:-7px;top:22px;width:12px;height:12px;background:#0d1e33;border:1px solid #6fa8d866;border-width:0 0 1px 1px;transform:rotate(45deg)}
+.dawg-go{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;border:0;border-radius:14px;background:#eef6ff;color:#0a2136;font:inherit;font-weight:750;font-size:16px;cursor:pointer;box-shadow:0 8px 26px #0006}
+.dawg-go:hover{background:#fff}.dawg-go:focus-visible,.dawg-box button:focus-visible{outline:3px solid #8dcaff;outline-offset:3px}
+.dawg-box{width:min(520px,calc(100vw - 28px));max-height:calc(100dvh - 32px);padding:0;overflow:auto;border:1px solid #3a5875;border-radius:22px;background:linear-gradient(160deg,#16304c,#0a1625 60%);color:#eef5fc;font:inherit}
+.dawg-box::backdrop{background:#040a13d9}
+.dawg-top{position:relative;height:210px;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#3b83bd,#12263f 70%)}
+.dawg-top img{position:absolute;left:50%;top:-6px;width:330px;transform:translateX(-50%)}.dawg-top .shut{opacity:0}.dawg-top.blink .shut{opacity:1}
+.dawg-x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:1px solid #8dcaff66;background:#0a1625cc;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.dawg-in{padding:18px 20px 22px}.dawg-note{display:inline-block;margin:0 0 12px;padding:6px 11px;border-radius:9px;background:#1f3d5b;color:#cfe6fa;font-size:13px;font-weight:600}
+.dawg-in h2{margin:0 0 8px;font-size:20px}.dawg-line{min-height:78px;margin:0 0 14px;font-size:18px;line-height:1.5;color:#eef5fc}
+.dawg-pick{display:grid;grid-template-columns:1fr 1fr;gap:9px}.dawg-pick button,.dawg-act button{min-height:48px;padding:9px 12px;border-radius:12px;border:1px solid #45688a;background:#142a42;color:#e7f2fc;font:inherit;font-size:15px;font-weight:600;cursor:pointer}.dawg-pick button[aria-pressed=true]{background:#a1d6ff;color:#0a2136;border-color:#a1d6ff}
+.dawg-act{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 14px}.dawg-act button{background:none}.dawg-act:empty{display:none}
+@media(prefers-reduced-motion:no-preference){.dawg-fig .body{animation:dawg-breathe 4.6s ease-in-out infinite;transform-origin:50% 100%}@keyframes dawg-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.006,1.013)}}.dawg-top.talk .body{animation:dawg-nod .55s ease-in-out infinite}@keyframes dawg-nod{0%,100%{transform:none}50%{transform:translateY(3px) rotate(.5deg)}}}
+.dawg-fig .body,.dawg-top .body{position:absolute;inset:0}
+@media(min-width:1700px){.dawg-fig{right:235px}}
+@media(max-width:1340px) and (min-width:701px){.dawg-say{display:none}.scene.has-dawg .scene-in{max-width:58%}.scene.has-dawg .dawg-headline{font-size:clamp(34px,4.1vw,54px)}.scene.has-dawg .scene-mic{top:auto;bottom:84px;width:210px}.dawg-fig{right:96px}}
+@media(max-width:1040px) and (min-width:701px){.scene.has-dawg .scene-in{max-width:54%}.scene.has-dawg .dawg-headline{font-size:clamp(28px,4vw,42px)}.scene.has-dawg .scene-mic,.dawg-talk{width:188px}.dawg-fig{right:-34px;height:86%;bottom:0}}
+@media(max-width:700px){.dawg-fig{right:-14px;bottom:168px;height:252px}.dawg-fig:before{inset:0 -10% 0}.scene.has-dawg .sky{max-width:58%}.scene.has-dawg .scene-actions{max-width:58%}.dawg-talk{position:relative;z-index:2;right:auto;bottom:auto;width:auto;margin:0 18px 18px}.dawg-say:before{left:auto;right:58px;top:-7px;transform:rotate(135deg)}.scene.has-dawg .scene-mic{width:calc(100% - 36px);max-width:none;margin-bottom:10px}}
+@media(max-width:360px){.dawg-fig{right:-30px;height:214px}.scene.has-dawg .scene-actions{max-width:54%}}
