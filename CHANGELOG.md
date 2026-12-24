@@ -1,6 +1,17 @@
 # Changelog (Claude development repository)
 
 
+## 1.15.0 (Directive 003, December 24, 2026)
+- Accessibility page: text up to double size, more space, high contrast, less motion, simple view, Listen buttons, no clocks or slower clocks, low-impact and seated workouts.
+- Call the play, a memory game made of words. Plays described in words.
+- AI DAWG Mentor renamed DAWG Mentor. Old links still open.
+- Now on main as the public test site. It keeps its records apart from the live app's. The alerts test page was taken out of this copy because it used the live app's storage names.
+
+## 1.14.0 (Directive 002, milestone 1, December 24, 2026)
+- Backups are checked, previewed, combined or replaced, and can be undone. Reminders. Attachments.
+- The Court, Weight Room and Daily Lab save only real numbers.
+- Pressure Lab saves when time runs out. Hidden menu, narrow screens, voice labels and High Contrast fixed.
+
 ## 1.13.0 (Directive 005, December 24, 2026)
 - Basketball Academy: 236 entries in 20 topics, search, letters, saved and recent entries, flashcards that space themselves out, 177 questions of six kinds, five levels with tests.
 - War Room: 28 animated plays and defenses, a personal playbook and a drawing board.
