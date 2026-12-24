@@ -1,7 +1,29 @@
 # Changelog (Claude development repository)
 
+## Release v1.2.0 candidate, December 24, 2026. Awaiting approval, not released to production
+"v1.2.0" is the release name in Directive 002. Engineering builds keep counting up from 1.8.1, so nothing looks older than it is.
+
+### Build 1.12.0: DAWG Index (Directive 004)
+- Player card in the header everywhere and in full on My Scorecard.
+- Weekly goals in nine categories, up or down, with importance, evidence, change history and excused weeks.
+- DAWG Index with adjustable shares, stars, "Assessment pending", and frozen finished weeks.
+- Games with personal objectives, box score checks, percentages and assist-to-turnover ratio.
+- Evidence with four labels: self-reported, attached, app-recorded, coach sign-off.
+- Weekly assessment, rule-based report, and next goals to accept, change or skip.
+- Career points and levels, paid once per activity with a daily limit.
+- SMART goals can now go down as well as up (audit item 8).
+
+### Build 1.11.0: DAWG RESET (Directive 003)
+- Thirteen generated sounds, layers, timers with fade-out, saved mixes, locked-screen playback, night screen.
+- Ten meditations and seven visualizations in five lengths, breathing guide, recovery journal.
+
+### Build 1.10.0: companion and facility (Directive 002)
+- Ten rooms, new Lobby, Talk to DAWG, twelve states, trophies, wardrobe.
+- Orange, gold and green interface colors replaced with ice blue and silver. Stars keep gold, silver and bronze.
+- First visit opens the Lobby. The profile setup is optional, as in v1.9.0.
+
 ## December 23, 2026
-- Added STATUS.md so both developers can see the current state. No app files changed.
+- Added DEVELOPMENT_STATUS.md so both developers can see the current state. No app files changed.
 
 ## v1.8.1, December 23, 2026. Approved for this repository, not released to production
 ### Fixed (audit items 1 to 5)
