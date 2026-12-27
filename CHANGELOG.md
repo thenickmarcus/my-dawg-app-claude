@@ -1,6 +1,10 @@
 # Changelog (Claude development repository)
 
 
+## 1.21.9, December 27, 2026
+Test version, published with Nick’s yes and before ChatGPT’s review of commit `d201823`. Made-up athletes only.
+- Lifts said set by set, such as "bench 135 for 8, 145 for 6", are read right.
+
 ## 1.21.8, December 27, 2026
 Test version, published with Nick’s yes and before ChatGPT’s review of commit `bb3ee30`. Made-up athletes only.
 - DAWG and the Voice Log understand "10 pushups", laps, and several exercises in one sentence.
