@@ -1,6 +1,9 @@
 # Changelog (Claude development repository)
 
 
+## 1.21.7, December 27, 2026
+Test version, published with Nick’s yes and before ChatGPT’s review of commit `b435c9c`. Made-up athletes only.
+
 ## 1.15.0 (Directive 003, December 24, 2026)
 - Accessibility page: text up to double size, more space, high contrast, less motion, simple view, Listen buttons, no clocks or slower clocks, low-impact and seated workouts.
 - Call the play, a memory game made of words. Plays described in words.
