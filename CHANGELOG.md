@@ -1,6 +1,10 @@
 # Changelog (Claude development repository)
 
 
+## 1.21.8, December 27, 2026
+Test version, published with Nick’s yes and before ChatGPT’s review of commit `bb3ee30`. Made-up athletes only.
+- DAWG and the Voice Log understand "10 pushups", laps, and several exercises in one sentence.
+
 ## 1.21.7, December 27, 2026
 Test version, published with Nick’s yes and before ChatGPT’s review of commit `b435c9c`. Made-up athletes only.
 
