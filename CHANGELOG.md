@@ -1,6 +1,12 @@
 # Changelog (Claude development repository)
 
 
+## Pilot 1.25.0, December 27, 2026
+In `pilot/`, put online because Nick asked, for very limited distribution. Built from `my-dawg`, commit `c4d9666`. The test site itself didn’t change.
+- For invited players 13 and older. Under 18, a parent or guardian confirms first.
+- Players make their own profile, with a photo or a logo, and send feedback by email or text.
+- No lawyer and no mental health professional has reviewed it. No live AI, no accounts, no server.
+
 ## 1.23.0, December 27, 2026
 Test version, published with Nick’s yes and before ChatGPT’s review of commit `403f8a9`. Made-up athletes only.
 - DAWG answers hard days with one step forward. When it sounds like more than a hard day, he points to people who can help.

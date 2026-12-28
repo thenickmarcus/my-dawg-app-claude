@@ -1,0 +1,253 @@
+{
+ "version": "DAWG v1.0",
+ "approval": "Subject to final owner approval",
+ "edition": "classic",
+ "assets": [
+  {
+   "file": "dawg/dawg-transparent.webp",
+   "width": 916,
+   "height": 1200,
+   "bytes": 86216,
+   "alpha": true,
+   "use": "Idle, focused and greeting pose",
+   "source": "originals/dawg-transparent.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-transparent-sm.webp",
+   "width": 488,
+   "height": 640,
+   "bytes": 32742,
+   "alpha": true,
+   "use": "Idle, focused and greeting pose (small screens)",
+   "source": "originals/dawg-transparent.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-mentor.webp",
+   "width": 915,
+   "height": 1200,
+   "bytes": 68228,
+   "alpha": true,
+   "use": "Mentor, competitive and thinking pose",
+   "source": "originals/dawg-mentor.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-mentor-sm.webp",
+   "width": 488,
+   "height": 640,
+   "bytes": 27602,
+   "alpha": true,
+   "use": "Mentor, competitive and thinking pose (small screens)",
+   "source": "originals/dawg-mentor.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-conversational.webp",
+   "width": 915,
+   "height": 1200,
+   "bytes": 79536,
+   "alpha": true,
+   "use": "Speaking, listening, encouraging and recovery pose",
+   "source": "originals/dawg-conversational.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-conversational-sm.webp",
+   "width": 488,
+   "height": 640,
+   "bytes": 32462,
+   "alpha": true,
+   "use": "Speaking, listening, encouraging and recovery pose (small screens)",
+   "source": "originals/dawg-conversational.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-celebration.webp",
+   "width": 915,
+   "height": 1200,
+   "bytes": 83114,
+   "alpha": true,
+   "use": "Celebrating pose",
+   "source": "originals/dawg-celebration.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-celebration-sm.webp",
+   "width": 488,
+   "height": 640,
+   "bytes": 34862,
+   "alpha": true,
+   "use": "Celebrating pose (small screens)",
+   "source": "originals/dawg-celebration.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-basketball.webp",
+   "width": 915,
+   "height": 1200,
+   "bytes": 88242,
+   "alpha": true,
+   "use": "Basketball pose",
+   "source": "originals/dawg-basketball.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-basketball-sm.webp",
+   "width": 488,
+   "height": 640,
+   "bytes": 34868,
+   "alpha": true,
+   "use": "Basketball pose (small screens)",
+   "source": "originals/dawg-basketball.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-blink.webp",
+   "width": 916,
+   "height": 1200,
+   "bytes": 12082,
+   "alpha": true,
+   "use": "Closed-eye frame for the idle blink",
+   "source": "originals/dawg-transparent.png",
+   "note": "Eyelids made from the approved picture; nothing else changed"
+  },
+  {
+   "file": "dawg/dawg-blink-sm.webp",
+   "width": 488,
+   "height": 640,
+   "bytes": 4580,
+   "alpha": true,
+   "use": "Closed-eye frame for the idle blink (small screens)",
+   "source": "originals/dawg-transparent.png",
+   "note": "Eyelids made from the approved picture; nothing else changed"
+  },
+  {
+   "file": "dawg/dawg-neutral.webp",
+   "width": 900,
+   "height": 1200,
+   "bytes": 42196,
+   "alpha": false,
+   "use": "Reference picture with studio background; not loaded by the app",
+   "source": "originals/dawg-neutral.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/dawg-training-facility.webp",
+   "width": 1600,
+   "height": 900,
+   "bytes": 104670,
+   "alpha": false,
+   "use": "Facility directory banner",
+   "source": "originals/dawg-training-facility.png",
+   "note": "Nike marks painted out. Shoe shape still needs replacing."
+  },
+  {
+   "file": "dawg/facility-hall.webp",
+   "width": 1500,
+   "height": 1342,
+   "bytes": 77390,
+   "alpha": false,
+   "use": "Backdrop for the Lobby and every room",
+   "source": "originals/dawg-training-facility.png",
+   "note": "The two clear halves of the approved picture, joined so DAWG can stand in front"
+  },
+  {
+   "file": "dawg/facility-hall-sm.webp",
+   "width": 820,
+   "height": 734,
+   "bytes": 33804,
+   "alpha": false,
+   "use": "Backdrop (small screens)",
+   "source": "originals/dawg-training-facility.png",
+   "note": "Same as facility-hall"
+  },
+  {
+   "file": "dawg/dawg-expressions.webp",
+   "width": 1360,
+   "height": 765,
+   "bytes": 78972,
+   "alpha": false,
+   "use": "Reference sheet; not loaded by the app",
+   "source": "originals/dawg-expressions.png",
+   "note": ""
+  },
+  {
+   "file": "dawg/face-confidence.webp",
+   "width": 760,
+   "height": 467,
+   "bytes": 22372,
+   "alpha": false,
+   "use": "Conversation picture: greeting",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  },
+  {
+   "file": "dawg/face-excitement.webp",
+   "width": 760,
+   "height": 467,
+   "bytes": 23286,
+   "alpha": false,
+   "use": "Conversation picture: celebrating",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  },
+  {
+   "file": "dawg/face-concentration.webp",
+   "width": 760,
+   "height": 467,
+   "bytes": 20926,
+   "alpha": false,
+   "use": "Conversation picture: listening and thinking",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  },
+  {
+   "file": "dawg/face-disappointment.webp",
+   "width": 760,
+   "height": 466,
+   "bytes": 21498,
+   "alpha": false,
+   "use": "Not used in the app: a young athlete should not be shown disappointment",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  },
+  {
+   "file": "dawg/face-encouragement.webp",
+   "width": 760,
+   "height": 466,
+   "bytes": 22828,
+   "alpha": false,
+   "use": "Conversation picture: speaking and encouraging",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  },
+  {
+   "file": "dawg/face-intensity.webp",
+   "width": 760,
+   "height": 466,
+   "bytes": 20702,
+   "alpha": false,
+   "use": "Conversation picture: Pressure Lab",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  },
+  {
+   "file": "dawg/face-avatar.webp",
+   "width": 128,
+   "height": 128,
+   "bytes": 3408,
+   "alpha": false,
+   "use": "Talk button and message avatar",
+   "source": "originals/dawg-expressions.png",
+   "note": "Cropped from the sheet"
+  }
+ ],
+ "withheld": [
+  {
+   "source": "originals/dawg-turnaround.png",
+   "why": "Shows Nike marks on eight shoes. Kept in the private source package until original footwear is supplied."
+  }
+ ]
+}

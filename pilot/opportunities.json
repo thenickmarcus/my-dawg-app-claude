@@ -1,0 +1,2079 @@
+{
+ "updated": "2026-12-23",
+ "items": [
+  {
+   "id": "joust27",
+   "title": "Noble Joust Classic",
+   "states": [
+    "ME"
+   ],
+   "place": "Noble High and Middle School, Berwick, ME",
+   "when": "January 16–17, 2027",
+   "starts": "2027-01-16",
+   "ends": "2027-01-17",
+   "deadline": null,
+   "who": "7th and 8th grade teams, boys and girls",
+   "cost": "$295 per team",
+   "what": "A competitive middle school tournament close to home.",
+   "step": "Ask your school or travel coach whether your team is entering.",
+   "url": "https://basketball.exposureevents.com/278143/the-noble-joust-classic-2027",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "jrhoophall27",
+   "title": "Jr. HoopHall Championships",
+   "states": [
+    "MA"
+   ],
+   "place": "Springfield, MA",
+   "when": "January 16–17, 2027",
+   "starts": "2027-01-16",
+   "ends": "2027-01-17",
+   "deadline": null,
+   "who": "Boys’ teams, up to 8th grade",
+   "cost": "$450 listed",
+   "what": "Three games guaranteed in the city where basketball was invented.",
+   "step": "Ask your travel coach whether your team is going.",
+   "url": "https://basketbull.org/events/jr-hoophall-championships-springfield-2027",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "tmbl27",
+   "title": "The Maine Basketball League",
+   "states": [
+    "ME"
+   ],
+   "place": "Gyms across southern Maine, including Saco",
+   "when": "Season runs to February 7, 2027",
+   "starts": null,
+   "ends": "2027-02-07",
+   "deadline": null,
+   "who": "Teams, grades 4–8",
+   "cost": "Through your team",
+   "what": "About 250 teams. Biddeford, Saco, Kennebunk, Wells, Sanford and Noble all have 8th grade boys’ teams.",
+   "step": "Not on a team? Ask your town program about next season.",
+   "url": "https://basketball.exposureevents.com/276627/the-maine-basketball-league/teams",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "nechamp27",
+   "title": "New England Basketball Championship",
+   "states": [
+    "ME",
+    "NH",
+    "VT",
+    "MA",
+    "RI",
+    "CT"
+   ],
+   "place": "Location not listed",
+   "when": "March 19–21, 2027",
+   "starts": "2027-03-19",
+   "ends": "2027-03-21",
+   "deadline": "2027-03-04",
+   "who": "Travel, community and school teams, grades 3–8, boys and girls",
+   "cost": "$450 per team",
+   "what": "Top teams from all six New England states. Teams have to qualify.",
+   "step": "Ask your coach now. Team sign-up closes March 4.",
+   "url": "https://www.statebasketballchampionship.com/new-tourney-overview",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "zgice27",
+   "title": "Zero Gravity Spring Icebreaker",
+   "states": [
+    "NH"
+   ],
+   "place": "The Rim Sports Complex, Hampton, NH",
+   "when": "March 20–21, 2027",
+   "starts": "2027-03-20",
+   "ends": "2027-03-21",
+   "deadline": null,
+   "who": "Boys’ and girls’ travel teams",
+   "cost": "See the page",
+   "what": "A season opener just over the Maine border.",
+   "step": "Ask your travel coach whether your team is entering.",
+   "url": "https://www.zerogravitybasketball.com/page/new-hampshire",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "zgmetro27",
+   "title": "Zero Gravity Metropolitan Grand Opener",
+   "states": [
+    "NY"
+   ],
+   "place": "House of Sports, Ardsley, NY",
+   "when": "March 20–21, 2027",
+   "starts": "2027-03-20",
+   "ends": "2027-03-21",
+   "deadline": null,
+   "who": "Boys’ and girls’ travel teams",
+   "cost": "See the page",
+   "what": "Spring tournament just north of New York City.",
+   "step": "Ask your travel coach whether your team is entering.",
+   "url": "https://www.zerogravitybasketball.com/page/events",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "zgsaco27",
+   "title": "Northern New England Championship",
+   "states": [
+    "ME"
+   ],
+   "place": "XL Sports World, Saco, ME",
+   "when": "April 3–4, 2027",
+   "starts": "2027-04-03",
+   "ends": "2027-04-04",
+   "deadline": null,
+   "who": "Boys’ and girls’ travel teams",
+   "cost": "See the page",
+   "what": "A regional Zero Gravity tournament in York County.",
+   "step": "Ask your travel coach. Not on a team? Go watch and meet club coaches.",
+   "url": "https://www.zerogravitybasketball.com/page/events",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "neinv27",
+   "title": "Northeast Invitational",
+   "states": [
+    "MA"
+   ],
+   "place": "Westford, MA",
+   "when": "April 24–25, 2027",
+   "starts": "2027-04-24",
+   "ends": "2027-04-25",
+   "deadline": null,
+   "who": "Boys’ and girls’ teams, grades 4–11",
+   "cost": "$395 listed",
+   "what": "Three games guaranteed, about as close as Massachusetts events get.",
+   "step": "Ask your travel coach whether your team is entering.",
+   "url": "https://basketbull.org/events/northeast-invitational-2027",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "wave27",
+   "title": "Blue Wave spring travel teams",
+   "states": [
+    "ME"
+   ],
+   "place": "Portland, South Portland and Saco, ME",
+   "when": "2027 dates not posted. The 2026 season began March 2",
+   "starts": null,
+   "ends": "2027-05-31",
+   "deadline": null,
+   "who": "Travel players. Ask about your grade",
+   "cost": "Ask the club",
+   "what": "Two practices a week plus weekend tournaments in southern Maine.",
+   "step": "Have a parent ask in January about 2027 assessments.",
+   "url": "https://www.bluewavebasketball.com/page/spring-aau",
+   "kind": "Tryout",
+   "entry": "solo",
+   "seen": "Club coaches",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "zgfinal27",
+   "title": "Zero Gravity National Finals",
+   "states": [
+    "MA"
+   ],
+   "place": "Boston, MA",
+   "when": "June 4–6, 2027",
+   "starts": "2027-06-04",
+   "ends": "2027-06-06",
+   "deadline": null,
+   "who": "Boys’ and girls’ teams, grades 3–12",
+   "cost": "See the page",
+   "what": "The biggest Zero Gravity weekend of the season.",
+   "step": "Ask your travel coach how teams get in.",
+   "url": "https://www.zerogravitybasketball.com/page/zghomepage",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "prinb27",
+   "title": "Princeton boys’ one-day elite camps",
+   "states": [
+    "NJ"
+   ],
+   "place": "Princeton University, NJ",
+   "when": "June 4, June 5, July 21 or July 22, 2027",
+   "starts": "2027-06-04",
+   "ends": "2027-07-22",
+   "deadline": null,
+   "who": "Boys entering grades 9–12 in September 2027. This year’s 8th graders qualify",
+   "cost": "$195 per day",
+   "what": "A full day in front of a Division I staff. Pick one date.",
+   "step": "Sign up at least two days before. Camps can fill early.",
+   "url": "https://www.princetonsportscamps.com/camps/boysbasketball.htm",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Princeton’s head coach and staff",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "acadb27",
+   "title": "Boys Academic Basketball Camp",
+   "states": [
+    "NY"
+   ],
+   "place": "Sarah Lawrence College, Bronxville, NY",
+   "when": "June 24, 2027, 2–9 PM",
+   "starts": "2027-06-24",
+   "ends": "2027-06-24",
+   "deadline": null,
+   "who": "Boys who will be sophomores, juniors or seniors, plus post-grads. This year’s 8th graders can aim for 2028",
+   "cost": "Not listed",
+   "what": "A one-day recruiting camp for strong students. The organizer says coaches from leagues such as the NESCAC, NEWMAC and UAA are confirmed.",
+   "step": "Ask which colleges are coming, and the price, before you sign up.",
+   "url": "https://academicbasketball.com/academic-basketball-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches from about a dozen leagues, says the organizer",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "pring27",
+   "title": "Princeton girls’ Tiger Tune Up",
+   "states": [
+    "NJ"
+   ],
+   "place": "Princeton University, NJ",
+   "when": "June 25 or June 26, 2027",
+   "starts": "2027-06-25",
+   "ends": "2027-06-26",
+   "deadline": null,
+   "who": "Girls entering grades 8–12 in September 2027",
+   "cost": "$275 per day",
+   "what": "One-day camp with college coaches in the gym.",
+   "step": "Sign up at least two days before. $50 off if you do both days.",
+   "url": "https://www.princetonsportscamps.com/camps/girlsbasketball.htm",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Princeton staff and Division III coaches",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "unhg27",
+   "title": "UNH girls’ basketball camp",
+   "states": [
+    "NH"
+   ],
+   "place": "University of New Hampshire, Durham, NH",
+   "when": "June 28–July 1 or July 19–22, 2027 (may change)",
+   "starts": "2027-06-28",
+   "ends": "2027-07-22",
+   "deadline": null,
+   "who": "Girls entering grades 2–9",
+   "cost": "Not posted yet",
+   "what": "Skills camp at the closest Division I school to York County.",
+   "step": "Sign-up is not open yet. Check the page this winter.",
+   "url": "https://www.unh.edu/youthprograms/course/girls-basketball-camp",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "allacadg27",
+   "title": "Girls All-Academic Camp",
+   "states": [
+    "MA"
+   ],
+   "place": "Babson College, Wellesley, MA",
+   "when": "June 28–29, 2027",
+   "starts": "2027-06-28",
+   "ends": "2027-06-29",
+   "deadline": null,
+   "who": "Girls. Grades not listed, so ask first",
+   "cost": "Not listed",
+   "what": "A two-day camp from the group that runs the boys’ academic recruiting camps.",
+   "step": "Ask about grades, price and which college coaches are coming.",
+   "url": "https://academicbasketball.com/academic-basketball-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "allacadb27",
+   "title": "Boys All-Academic Basketball Camp",
+   "states": [
+    "MA"
+   ],
+   "place": "Babson College, Wellesley, MA",
+   "when": "June 30–July 1, 2027",
+   "starts": "2027-06-30",
+   "ends": "2027-07-01",
+   "deadline": null,
+   "who": "Boys who will be sophomores, juniors or seniors, plus post-grads. This year’s 8th graders can aim for 2028",
+   "cost": "Not listed",
+   "what": "Two days for strong students. The organizer says Tufts, Amherst, MIT and Babson have recruited at past camps.",
+   "step": "Ask which colleges are coming in 2027, and the price, before you sign up.",
+   "url": "https://academicbasketball.com/academic-basketball-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "prindev27",
+   "title": "Princeton boys’ overnight development camp",
+   "states": [
+    "NJ"
+   ],
+   "place": "Princeton University, NJ",
+   "when": "July 8–11, 2027",
+   "starts": "2027-07-08",
+   "ends": "2027-07-11",
+   "deadline": null,
+   "who": "Boys entering grades 5–12",
+   "cost": "$775 overnight, $600 day",
+   "what": "Four days of teaching for players who want to build skills first.",
+   "step": "Sign up at least two days before.",
+   "url": "https://www.princetonsportscamps.com/camps/boysbasketball.htm",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hofnat27",
+   "title": "Hall of Fame National Invitational",
+   "states": [
+    "MA"
+   ],
+   "place": "Springfield, MA",
+   "when": "July 10–11, 2027",
+   "starts": "2027-07-10",
+   "ends": "2027-07-11",
+   "deadline": null,
+   "who": "Boys’ and girls’ teams, grades 3–12",
+   "cost": "$450 listed",
+   "what": "Summer tournament with three games guaranteed.",
+   "step": "Ask your travel coach whether your team is entering.",
+   "url": "https://basketbull.org/events/hall-of-fame-national-invitational-2027",
+   "kind": "Tournament",
+   "entry": "team",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "usm27",
+   "title": "USM Boys’ SWISH Basketball Camp",
+   "states": [
+    "ME"
+   ],
+   "place": "University of Southern Maine, Gorham, ME",
+   "when": "2027 dates due in January",
+   "starts": null,
+   "ends": "2027-07-15",
+   "deadline": null,
+   "who": "Boys, grades 3–8",
+   "cost": "Not posted yet",
+   "what": "Coached by the college staff. Space has been limited to 100.",
+   "step": "Check the page in January. Girls: ask USM about its other camps.",
+   "url": "https://usm.maine.edu/sports-camps-clinics/camps/",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "USM college staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "pringe27",
+   "title": "Princeton girls’ elite camp",
+   "states": [
+    "NJ"
+   ],
+   "place": "Princeton University, NJ",
+   "when": "July 31–August 1, 2027",
+   "starts": "2027-07-31",
+   "ends": "2027-08-01",
+   "deadline": null,
+   "who": "Girls entering grades 8–12 in September 2027",
+   "cost": "$550 overnight, $500 day",
+   "what": "Two days of drills and games with college coaches watching.",
+   "step": "Sign up at least two days before. Camps can fill early.",
+   "url": "https://www.princetonsportscamps.com/camps/girlsbasketball.htm",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Princeton staff and Division III coaches",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "usmg27",
+   "title": "USM Girls’ Swish Basketball Day Camp",
+   "states": [
+    "ME"
+   ],
+   "place": "University of Southern Maine, Gorham, ME",
+   "when": "2027 dates not confirmed. The page shows July 13–16 with no year",
+   "starts": null,
+   "ends": "2027-07-31",
+   "deadline": null,
+   "who": "Girls, grades 3–8",
+   "cost": "$300 shown, but the page gives no year",
+   "what": "A four-day camp on the USM campus. Space is limited to 100.",
+   "step": "Check the page in January, or have a parent ask USM about 2027 dates.",
+   "url": "https://usm.maine.edu/sports-camps-clinics/girls-swish-basketball-day-camp/",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "umaine27",
+   "title": "UMaine basketball camps",
+   "states": [
+    "ME"
+   ],
+   "place": "University of Maine, Orono, ME",
+   "when": "2027 dates not posted yet",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "Ask about ages",
+   "cost": "Not posted yet",
+   "what": "Camps at Maine’s only Division I school.",
+   "step": "Check the summer camp page this spring.",
+   "url": "https://umaine.edu/summercamps/",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "dartb27",
+   "title": "Dartmouth boys’ elite camp",
+   "states": [
+    "NH"
+   ],
+   "place": "Leede Arena, Dartmouth College, Hanover, NH",
+   "when": "2027 dates not posted yet",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "Last listed for boys entering grades 9–12. Check the 2027 rule",
+   "cost": "Last listed at $275 per session",
+   "what": "Play in front of a Division I staff at an Ivy League school.",
+   "step": "Check the page this spring for 2027 dates.",
+   "url": "https://gogreenbasketball.com/camp1.html",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Dartmouth’s head coach and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "nerr27",
+   "title": "Elite 75 Frosh/Soph Showcase",
+   "states": [
+    "MA",
+    "CT",
+    "NY",
+    "NJ"
+   ],
+   "place": "2026 stops: Foxborough MA, Hamden CT, Cortland NY, Lyndhurst NJ",
+   "when": "2027 dates not posted. The 2026 events ran September to October",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Freshmen and sophomores. This year’s 8th graders can aim for fall 2027",
+   "cost": "The 2026 New York stop was $99",
+   "what": "Scouts evaluate every player, and each one gets a profile that college coaches can search.",
+   "step": "Put this on your fall list. Check the page in the summer.",
+   "url": "https://newenglandrecruitingreport.com/events/category/elite-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "New England Recruiting Report scouts",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "ncaa",
+   "title": "Free NCAA Profile Page",
+   "states": [
+    "All"
+   ],
+   "place": "Online, with a parent",
+   "when": "Any time",
+   "starts": null,
+   "ends": null,
+   "deadline": null,
+   "who": "Any student thinking about college sports",
+   "cost": "Free",
+   "what": "Gives you an NCAA ID and reminders about the classes college athletes need.",
+   "step": "Choose the free Profile Page account. Paid accounts can wait.",
+   "url": "https://www.ncaa.org/student-athlete/eligibility-center",
+   "kind": "Plan ahead",
+   "entry": "solo",
+   "seen": "",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hsaabal27",
+   "title": "High School All-American Showcase, Baltimore",
+   "states": [
+    "US"
+   ],
+   "place": "Baltimore, MD",
+   "when": "March 13, 2027",
+   "starts": "2027-03-13",
+   "ends": "2027-03-13",
+   "deadline": null,
+   "who": "Ages 13–19. Boys and girls play in separate events",
+   "cost": "$165",
+   "what": "At least three filmed games and a skills session. Your written evaluation goes to college coaches around the country.",
+   "step": "A parent signs up and pays. Register at least 10 days ahead to avoid a $25 late fee.",
+   "url": "https://hsallamerican.com/boys-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited, and can watch the game film",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hsaanj27",
+   "title": "High School All-American Showcase, New Jersey",
+   "states": [
+    "NJ"
+   ],
+   "place": "Marlboro, NJ",
+   "when": "March 14, 2027",
+   "starts": "2027-03-14",
+   "ends": "2027-03-14",
+   "deadline": null,
+   "who": "Ages 13–19. Boys and girls play in separate events",
+   "cost": "$165",
+   "what": "At least three filmed games and a skills session. Your written evaluation goes to college coaches around the country.",
+   "step": "A parent signs up and pays. Register at least 10 days ahead to avoid a $25 late fee.",
+   "url": "https://hsallamerican.com/boys-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited, and can watch the game film",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hsaaphl27",
+   "title": "High School All-American Showcase, Philadelphia",
+   "states": [
+    "PA"
+   ],
+   "place": "Philadelphia, PA",
+   "when": "April 18, 2027",
+   "starts": "2027-04-18",
+   "ends": "2027-04-18",
+   "deadline": null,
+   "who": "Ages 13–19. Boys and girls play in separate events",
+   "cost": "$165",
+   "what": "At least three filmed games and a skills session. Your written evaluation goes to college coaches around the country.",
+   "step": "A parent signs up and pays. Register at least 10 days ahead to avoid a $25 late fee.",
+   "url": "https://hsallamerican.com/boys-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited, and can watch the game film",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hsaany27",
+   "title": "High School All-American Showcase, New York",
+   "states": [
+    "NY"
+   ],
+   "place": "New York, NY",
+   "when": "May 15, 2027",
+   "starts": "2027-05-15",
+   "ends": "2027-05-15",
+   "deadline": null,
+   "who": "Ages 13–19. Boys. Girls, check the girls’ showcase page for a date",
+   "cost": "$165",
+   "what": "At least three filmed games and a skills session. Your written evaluation goes to college coaches around the country.",
+   "step": "A parent signs up and pays. Register at least 10 days ahead to avoid a $25 late fee.",
+   "url": "https://hsallamerican.com/boys-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited, and can watch the game film",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hsaabos27",
+   "title": "High School All-American Showcase, Boston",
+   "states": [
+    "MA"
+   ],
+   "place": "Boston, MA",
+   "when": "May 16, 2027",
+   "starts": "2027-05-16",
+   "ends": "2027-05-16",
+   "deadline": null,
+   "who": "Ages 13–19. Boys. Girls, check the girls’ showcase page for a date",
+   "cost": "$165",
+   "what": "At least three filmed games and a skills session. Your written evaluation goes to college coaches around the country.",
+   "step": "A parent signs up and pays. Register at least 10 days ahead to avoid a $25 late fee.",
+   "url": "https://hsallamerican.com/boys-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited, and can watch the game film",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "hsaaus27",
+   "title": "High School All-American Showcase, other cities",
+   "states": [
+    "US"
+   ],
+   "place": "31 more cities, including Miami, Atlanta, Dallas, Chicago, Los Angeles and Seattle",
+   "when": "February 20 to May 8, 2027",
+   "starts": "2027-02-20",
+   "ends": "2027-05-08",
+   "deadline": null,
+   "who": "Ages 13–19, boys and girls. Dates differ by city",
+   "cost": "$165",
+   "what": "At least three filmed games and a skills session. Your written evaluation goes to college coaches around the country.",
+   "step": "A parent signs up and pays. Register at least 10 days ahead to avoid a $25 late fee.",
+   "url": "https://hsallamerican.com/boys-showcases",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited, and can watch the game film",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "gl-austin-spurs-27",
+   "title": "Austin Spurs tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Leander, TX",
+   "when": "2027 date not posted. In 2026 it was September 12",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-capital-city-go-go-27",
+   "title": "Capital City Go-Go tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-cleveland-charge-27",
+   "title": "Cleveland Charge tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: North Ridgeville, OH",
+   "when": "2027 date not posted. In 2026 it was September 26",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-coachella-valley-lakers-27",
+   "title": "Coachella Valley Lakers tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-college-park-skyhawks-27",
+   "title": "College Park Skyhawks tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "bluecoats27",
+   "title": "Delaware Blue Coats tryout",
+   "states": [
+    "NJ",
+    "US"
+   ],
+   "place": "2026 tryout: Glassboro, NJ and Wilmington, DE",
+   "when": "2027 date not posted. In 2026 it was September 12 and October 4",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-grand-rapids-gold-27",
+   "title": "Grand Rapids Gold tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Denver, CO",
+   "when": "2027 date not posted. In 2026 it was August 30",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-greensboro-swarm-27",
+   "title": "Greensboro Swarm tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Greensboro, NC",
+   "when": "2027 date not posted. In 2026 it was September 19",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-iowa-wolves-27",
+   "title": "Iowa Wolves tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Minneapolis, MN",
+   "when": "2027 date not posted. In 2026 it was September 12",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-laketown-squadron-27",
+   "title": "Laketown Squadron tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Metairie, LA",
+   "when": "2027 date not posted. In 2026 it was September 19",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "lineets27",
+   "title": "Long Island Nets tryout",
+   "states": [
+    "NY"
+   ],
+   "place": "2026 tryout: Old Westbury, NY",
+   "when": "2027 date not posted. In 2026 it was September 13",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "mainecelt27",
+   "title": "Maine Celtics tryout",
+   "states": [
+    "ME"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-memphis-hustle-27",
+   "title": "Memphis Hustle tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Memphis, TN",
+   "when": "2027 date not posted. In 2026 it was September 19",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-mexico-city-capitanes-27",
+   "title": "Mexico City Capitanes tryout",
+   "states": [
+    "INT"
+   ],
+   "place": "2026 tryout: Mexico City, Mexico",
+   "when": "2027 date not posted. In 2026 it was October 3 and 4",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-motor-city-cruise-27",
+   "title": "Motor City Cruise tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Detroit, MI",
+   "when": "2027 date not posted. In 2026 it was September 13",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-noblesville-boom-27",
+   "title": "Noblesville Boom tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-oklahoma-city-blue-27",
+   "title": "Oklahoma City Blue tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-osceola-magic-27",
+   "title": "Osceola Magic tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Kissimmee, FL",
+   "when": "2027 date not posted. In 2026 it was September 5",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-raptors-905-27",
+   "title": "Raptors 905 tryout",
+   "states": [
+    "INT"
+   ],
+   "place": "2026 tryout: Toronto, Canada",
+   "when": "2027 date not posted. In 2026 it was September 12",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-rio-grande-valley-vipers-27",
+   "title": "Rio Grande Valley Vipers tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Edinburg, TX",
+   "when": "2027 date not posted. In 2026 it was September 12",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-rip-city-remix-27",
+   "title": "Rip City Remix tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-salt-lake-city-stars-27",
+   "title": "Salt Lake City Stars tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-san-diego-clippers-27",
+   "title": "San Diego Clippers tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-santa-cruz-warriors-27",
+   "title": "Santa Cruz Warriors tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-sioux-falls-skyforce-27",
+   "title": "Sioux Falls Skyforce tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Miami, FL",
+   "when": "2027 date not posted. In 2026 it was September 27",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-stockton-kings-27",
+   "title": "Stockton Kings tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-texas-legends-27",
+   "title": "Texas Legends tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Prestonwood Baptist Church, 6801 W Park Blvd, Plano, TX",
+   "when": "September 18 or October 2, 2027",
+   "starts": "2027-09-18",
+   "ends": "2027-10-02",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "$300 for each session. Refunds are minus a $125 fee",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Apply and pay on the team’s page. Ask which coaches will be there before you pay. In college? Ask your compliance office first.",
+   "url": "https://texas.gleague.nba.com/local-tryouts",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-valley-suns-27",
+   "title": "Valley Suns tryout",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-westchester-knicks-27",
+   "title": "Westchester Knicks tryout",
+   "states": [
+    "NY"
+   ],
+   "place": "Not posted yet",
+   "when": "2027 date not posted. No 2026 date was listed when we checked",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-windy-city-bulls-27",
+   "title": "Windy City Bulls tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Chicago, IL",
+   "when": "2027 date not posted. In 2026 it was September 26",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "gl-wisconsin-herd-27",
+   "title": "Wisconsin Herd tryout",
+   "states": [
+    "US"
+   ],
+   "place": "2026 tryout: Oshkosh, WI",
+   "when": "2027 date not posted. In 2026 it was October 3",
+   "starts": null,
+   "ends": "2027-10-31",
+   "deadline": null,
+   "who": "Pro. The G League form says players must be at least 18",
+   "cost": "Not posted yet",
+   "what": "A G League team’s local tryout. A team can invite up to three players from it to training camp.",
+   "step": "Watch this page in July and August. In college? Ask your compliance office first.",
+   "url": "https://gleague.nba.com/local-tryouts-2026",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "The team’s own coaches and staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "atlas27",
+   "title": "94x50 League player combine",
+   "states": [
+    "NJ",
+    "US"
+   ],
+   "place": "Oceanport, NJ and Sacramento, CA",
+   "when": "January 16, 2027, 12–5 PM",
+   "starts": "2027-01-16",
+   "ends": "2027-01-16",
+   "deadline": null,
+   "who": "Former college players, pros and free agents",
+   "cost": "Not listed",
+   "what": "A one-day combine. Players may be picked in the league’s draft the next day.",
+   "step": "Refunds stop 7 days before. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://www.basketballatlas.com/events/combine/register",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "94x50 League teams",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "contractw27",
+   "title": "The Contract, women’s pro camp",
+   "states": [
+    "US"
+   ],
+   "place": "Memphis, TN",
+   "when": "March 26–27, 2027",
+   "starts": "2027-03-26",
+   "ends": "2027-03-27",
+   "deadline": null,
+   "who": "Women who have finished their college eligibility. 64 players",
+   "cost": "Not listed. Sign-up is not open yet",
+   "what": "Eight teams, two days, and every game is filmed.",
+   "step": "Watch the page for sign-up. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://www.elitesportsempower.com/event-details/the-contract-womens-pro-camp-march-26-27-2027-memphis-tn",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Overseas coaches, scouts, agents and basketball executives",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "esl27",
+   "title": "Eurobasket Summer League, Las Vegas",
+   "states": [
+    "US"
+   ],
+   "place": "Las Vegas, NV",
+   "when": "July 11–13, 2027",
+   "starts": "2027-07-11",
+   "ends": "2027-07-13",
+   "deadline": "2027-05-15",
+   "who": "College players who are finishing, and pros. They screen players",
+   "cost": "$475 by May 15, then $575. No refunds",
+   "what": "Games, film and stats during NBA Summer League week.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://www.eurobasketsummerleague.com/camp/Las%20Vegas",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Teams are coached by international scouts and coaches",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "eurogr27",
+   "title": "Euro-Grades Las Vegas combine",
+   "states": [
+    "US"
+   ],
+   "place": "Las Vegas, NV",
+   "when": "July 11–13, 2027",
+   "starts": "2027-07-11",
+   "ends": "2027-07-13",
+   "deadline": null,
+   "who": "Pro prospects. You apply with film",
+   "cost": "Not listed",
+   "what": "Overseas scouting combine during NBA Summer League.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://euro-grades.com/las-vegas/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Overseas scouts, coaches, agents and general managers",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "c2c27",
+   "title": "Coast2Coast International Showcase",
+   "states": [
+    "US"
+   ],
+   "place": "Las Vegas, NV",
+   "when": "July 14–16, 2027",
+   "starts": "2027-07-14",
+   "ends": "2027-07-16",
+   "deadline": null,
+   "who": "Pro prospects",
+   "cost": "Not listed",
+   "what": "At least three filmed games and a team practice.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://www.coast2coastbasketball.com/events/las-vegas-coast2coast-international-basketball-showcase-7",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "European, Asian and G League scouts and coaches",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "epbca27",
+   "title": "EuroProBasket camp, California",
+   "states": [
+    "US"
+   ],
+   "place": "Orange County and Los Angeles area, CA",
+   "when": "July 2027. Exact days not posted",
+   "starts": "2027-07-01",
+   "ends": "2027-07-31",
+   "deadline": null,
+   "who": "Ages 18–28",
+   "cost": "Not listed",
+   "what": "Three days of European-style training and filmed games, without flying to Spain.",
+   "step": "Apply first. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://europrobasket.com/programs/global-id-camps/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "European professional coaches",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "epbott27",
+   "title": "EuroProBasket camp, Ottawa",
+   "states": [
+    "INT"
+   ],
+   "place": "Carleton University, Ottawa, Canada",
+   "when": "July 2027. Exact days not posted",
+   "starts": "2027-07-01",
+   "ends": "2027-07-31",
+   "deadline": null,
+   "who": "Ages 18–28",
+   "cost": "Not listed",
+   "what": "Three days with European coaches and the Carleton Ravens staff.",
+   "step": "Check that your passport is ready. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://europrobasket.com/programs/canada-global-id-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "European coaches and Carleton’s university staff",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "eurogreast27",
+   "title": "Euro-Grades East Coast combine",
+   "states": [
+    "US"
+   ],
+   "place": "City not posted",
+   "when": "October 1–2, 2027",
+   "starts": "2027-10-01",
+   "ends": "2027-10-02",
+   "deadline": null,
+   "who": "Pro prospects. You apply with film",
+   "cost": "Not listed",
+   "what": "The fall version of the Las Vegas combine.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://euro-grades.com/east-coast-combine/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Overseas scouts, coaches, agents and general managers",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "epbw27",
+   "title": "EuroProBasket women’s pro program",
+   "states": [
+    "EU"
+   ],
+   "place": "Valencia, Spain",
+   "when": "January 10–30 or September 5–25, 2027",
+   "starts": "2027-01-10",
+   "ends": "2027-09-25",
+   "deadline": "2026-12-27",
+   "who": "Women, ages 18–33",
+   "cost": "€1,100, or €2,100 with a hotel. Flights and most meals are extra",
+   "what": "Three weeks of practice and games for a first pro contract in Europe.",
+   "step": "Sign-up closes two weeks before each start. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://europrobasket.com/programs/womens-professional-program/",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "European coaches, agents and scouts",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "epbsl27",
+   "title": "European Summer League",
+   "states": [
+    "EU"
+   ],
+   "place": "Valencia, Spain",
+   "when": "April 3 to June 22, 2027, for 1 to 12 weeks",
+   "starts": "2027-04-03",
+   "ends": "2027-06-22",
+   "deadline": null,
+   "who": "High-level players, ages 18–33",
+   "cost": "From €1,100 for one week. Hotel, flights and meals are extra",
+   "what": "Pro coaching and at least four games, with film.",
+   "step": "Check passport and visa rules early. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://europrobasket.com/programs/european-summer-league/",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "European coaches, teams, agents and scouts",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "eetger27",
+   "title": "Elite Euro Talent Germany Showcase",
+   "states": [
+    "EU"
+   ],
+   "place": "Hagen, Germany",
+   "when": "April 3–4, 2027",
+   "starts": "2027-04-03",
+   "ends": "2027-04-04",
+   "deadline": null,
+   "who": "Boys born 2008–2013",
+   "cost": "€69 until December 31, 2026. Travel and housing are extra",
+   "what": "Made for players in Germany, but open to players from anywhere. 24 spots in each age group.",
+   "step": "A parent has to plan this trip. Compare the full cost with a showcase near home.",
+   "url": "https://eliteurotalent.com/2027-germany-showcase",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "International coaches and scouts",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "epbger27",
+   "title": "EuroProBasket camp, Germany",
+   "states": [
+    "EU"
+   ],
+   "place": "Basketball Campus Köln, Cologne, Germany",
+   "when": "May 2027. Exact days not posted",
+   "starts": "2027-05-01",
+   "ends": "2027-05-31",
+   "deadline": null,
+   "who": "Ages 18–24. Ages 16–17 need an adult with them",
+   "cost": "Not listed. Flights and housing are extra",
+   "what": "Three days of training and filmed games with RheinStars Köln coaches.",
+   "step": "Check that your passport is ready. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
+   "url": "https://europrobasket.com/programs/germany-global-id-camp/",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "European professional coaches",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "High school",
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "eetita27",
+   "title": "Elite Euro Talent Italy Camp and Showcase",
+   "states": [
+    "EU"
+   ],
+   "place": "Arezzo, Tuscany, Italy",
+   "when": "June 27–July 2, 2027",
+   "starts": "2027-06-27",
+   "ends": "2027-07-02",
+   "deadline": null,
+   "who": "Boys, ages 12–18, born in 2009 or later",
+   "cost": "€890 for the first 10 players, then more",
+   "what": "A six-day camp and showcase, now in its ninth year.",
+   "step": "A parent has to plan this trip. Ask what the fee covers.",
+   "url": "https://eliteurotalent.com/2027-italy-showcase",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Visiting clubs, coaches, scouts and agents",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "jucoportal27",
+   "title": "All-American Portal Showcase",
+   "states": [
+    "US"
+   ],
+   "place": "Atlanta, GA and Kansas City. Gyms not posted yet",
+   "when": "May 14–16, 2027",
+   "starts": "2027-05-14",
+   "ends": "2027-05-16",
+   "deadline": null,
+   "who": "Unsigned seniors in the class of 2027, post-grads, returning junior college sophomores, transfers and international players",
+   "cost": "Not listed",
+   "what": "Check-in is Friday. Games are Saturday and Sunday, for players still looking for a college.",
+   "step": "Fill out the nomination form on the site. Ask the price, the refund rule and which coaches came last year before you pay.",
+   "url": "https://jucoshowcase.com/?page_id=772",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says NCAA, NAIA and junior college coaches. No schools are named",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "High school",
+    "College"
+   ]
+  },
+  {
+   "id": "jucoinvite27",
+   "title": "All-American JUCO Showcase Invitational",
+   "states": [
+    "US"
+   ],
+   "place": "Atlanta, GA. Gym not posted yet",
+   "when": "July 9–11, 2027",
+   "starts": "2027-07-09",
+   "ends": "2027-07-11",
+   "deadline": null,
+   "who": "Rising and returning junior college sophomores. Invite only",
+   "cost": "Not listed",
+   "what": "Check-in is Friday. Games are Saturday and Sunday.",
+   "step": "You need an invite, and anyone can nominate a player on the site. Ask the price, the refund rule and which coaches came last year before you pay.",
+   "url": "https://jucoshowcase.com/?page_id=4170",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says past events drew college coaches and NBA scouts. No names for 2027 yet",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "College"
+   ]
+  },
+  {
+   "id": "europecombine27",
+   "title": "Europe Combine",
+   "states": [
+    "EU"
+   ],
+   "place": "Host city due in spring 2027. The 2026 event was in Bilbao, Spain",
+   "when": "June 2027. Exact days not posted",
+   "starts": null,
+   "ends": "2027-06-30",
+   "deadline": null,
+   "who": "Ages 17–23, chosen by video. Under 18 needs a parent’s permission",
+   "cost": "Price due in spring 2027. Pre-registration is free",
+   "what": "A combine with 5-on-5 games, training and athletic testing.",
+   "step": "Watch the page in spring for dates, place and price. Ask about flights, housing and refunds, and which scouts came last year, before you pay.",
+   "url": "https://europecombine.com/index.html",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "Scouts, agents and universities can apply to attend. None are named yet",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "High school",
+    "College"
+   ]
+  },
+  {
+   "id": "tblcombine27",
+   "title": "The Basketball League Draft Combine",
+   "states": [
+    "US"
+   ],
+   "place": "The Farmers Bank Fieldhouse, 645 Fieldhouse Way, Lebanon, IN",
+   "when": "January 30–31, 2027",
+   "starts": "2027-01-30",
+   "ends": "2027-01-31",
+   "deadline": null,
+   "who": "Pro. Ages 18 and up",
+   "cost": "Not listed. No refunds",
+   "what": "A tryout for The Basketball League, a U.S. pro league with more than 35 teams.",
+   "step": "Ask the full price and which coaches and teams came last year before you pay. In college? Ask your compliance office first.",
+   "url": "https://www.eventbrite.com/e/the-basketball-league-2027-draft-combine-registration-2005580559442",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "It is the league’s own tryout. The page does not name the coaches or teams",
+   "status": "open",
+   "added": "2026-12-23",
+   "levels": [
+    "Pro"
+   ]
+  },
+  {
+   "id": "upshot27",
+   "title": "UPSHOT League women’s tryouts",
+   "states": [
+    "US"
+   ],
+   "place": "Not posted yet. The 2026 tryouts were in Greensboro, NC and Jacksonville, FL",
+   "when": "2027 dates not posted. In 2026 they were March 1 and March 15",
+   "starts": null,
+   "ends": "2027-04-30",
+   "deadline": null,
+   "who": "Women starting a pro career, including players who have finished college ball",
+   "cost": "Not listed",
+   "what": "Open tryouts for a women’s pro league in the United States.",
+   "step": "Watch the league’s news this winter. Ask the price and the refund rule before you sign up. In college? Ask your compliance office first.",
+   "url": "https://www.prnewswire.com/news-releases/the-upshot-league-announces-womens-professional-basketball-tryouts-302683816.html",
+   "kind": "Pro tryout",
+   "entry": "solo",
+   "seen": "In 2026 the league said its executives and coaching staffs would be there",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "hgacademic27",
+   "title": "Hoop Group Academic Elite Camp",
+   "states": [
+    "PA",
+    "MA"
+   ],
+   "place": "Not posted yet. The 2026 camps were in Haverford, PA and Milton, MA",
+   "when": "2027 dates not posted. In 2026 they were June 20–21 and August 1–2",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "High school players. The 2026 camps were for the classes of 2027 to 2030",
+   "cost": "Not listed. Without insurance, you get a credit, and only if you cancel 7 days ahead",
+   "what": "Games, film sessions and talks with college coaches, for players who want a strong academic school.",
+   "step": "Watch the page for dates. Ask the price, if it is for boys or girls, and which coaches came last year before you pay.",
+   "url": "https://www.hoopgroup.com/page/academic-elite-camp",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says coaches from high-academic colleges. No schools are named",
+   "status": "watch",
+   "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
+  }
+ ]
+}
