@@ -1,6 +1,13 @@
 # Changelog (Claude development repository)
 
 
+## Pilot 1.26.0, December 28, 2026
+Built from `my-dawg`, commit `c80bf27`. Published with Nick’s yes.
+- Workout sheets to change, print and share, Coach Nick’s workout book, and training days based on what trainers do now, with sand, feet, ankles and hips.
+- Personal Playbook: know your body, a SWOT, and a one-page game plan.
+- Notes for parents, trainers and coaches. Privacy and skipping said plainly, with a new section in the privacy notice.
+- Exercise and basketball advice is a first draft that Nick is still reviewing. No lawyer or health professional has reviewed it.
+
 ## Pilot 1.25.1, December 28, 2026
 Built from `my-dawg`, commit `a7e607a`. Published with Nick’s yes.
 - Teams have a first and last season and line up newest first.
