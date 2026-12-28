@@ -1,6 +1,11 @@
 # Changelog (Claude development repository)
 
 
+## 1.23.0, December 27, 2026
+Test version, published with Nick’s yes and before ChatGPT’s review of commit `403f8a9`. Made-up athletes only.
+- DAWG answers hard days with one step forward. When it sounds like more than a hard day, he points to people who can help.
+- The words are a draft. A mental health professional has not reviewed them.
+
 ## 1.22.0, December 27, 2026
 Test version, published with Nick’s yes and before ChatGPT’s review of commit `01a9d8d`. Made-up athletes only.
 - DAWG and the Voice Log know about 2,000 exercises and drills by name.
