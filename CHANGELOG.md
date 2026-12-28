@@ -1,6 +1,11 @@
 # Changelog (Claude development repository)
 
 
+## Pilot 1.25.1, December 28, 2026
+Built from `my-dawg`, commit `a7e607a`. Published with Nick’s yes.
+- Teams have a first and last season and line up newest first.
+- Stats ask which season, level and grade or age before the numbers.
+
 ## Pilot 1.25.0, December 27, 2026
 In `pilot/`, put online because Nick asked, for very limited distribution. Built from `my-dawg`, commit `c4d9666`. The test site itself didn’t change.
 - For invited players 13 and older. Under 18, a parent or guardian confirms first.

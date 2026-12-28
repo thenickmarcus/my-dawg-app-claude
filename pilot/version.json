@@ -1,10 +1,10 @@
 {
  "app": "MY DAWG",
  "kind": "pilot",
- "version": "1.25.0",
- "commit": "c4d966603d67be1300087c58a9b0ae86c668ffd0",
- "offline": "1.25.0-ebd79353c6ca",
- "made": "2026-12-28T04:25:45.360Z",
+ "version": "1.25.1",
+ "commit": "a7e607a7a807133cc7002684267a62059c79a0cc",
+ "offline": "1.25.1-9b5bd2187389",
+ "made": "2026-12-28T05:41:28.588Z",
  "files": {
   "dawg/dawg-basketball-sm.webp": "f96d88d0a080340a0671dbd5879c2f1c90e326185b97ba4300a414bd9e83d72b",
   "dawg/dawg-basketball.webp": "01a97e1e365ed3b3878091cb4cf5b9bd76fb1b4cf8038f459f35bdfcf6518ae1",
@@ -36,9 +36,9 @@
   "icons/icon-192.png": "00ab505ddc9907288567e4f45a526fa10499faa73618010e86501b69482e7a75",
   "icons/icon-512.png": "724bf4891fc269a66ea26c90472adb451c531cb304934fa1941978f9a3966628",
   "icons/maskable-512.png": "199c231c2cd24812615b724559cfaf873ae85c4cd036bb57c0e44f58b984e12f",
-  "index.html": "5310928d8d02ab48661d01dc27d253c1c31265a24278eb59e233258a0ed3ef8a",
+  "index.html": "19fe0df1fe16bdae4d7d5f5a88c903f2d914feb27d25bf54a69bd4377b363579",
   "manifest.webmanifest": "f6a8b668fa9d368710da7844e67554ab47ea90ee33150aa7b6acede14befc2e7",
   "opportunities.json": "4c5708322acfd739a89cc38ceeaab162aa006fe136bcda408439a311f67e2d2a",
-  "sw.js": "800ebfd2997eb2dfda61254d37a751277efdbc9bcebfac9e1d1f04a0340c16ba"
+  "sw.js": "deec02dc8a2e5f0ed6fdd8664e38ba26b6154fd2ba55cf8dd44417143fe0c4ee"
  }
 }
