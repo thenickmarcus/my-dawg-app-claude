@@ -1,6 +1,12 @@
 # Changelog (Claude development repository)
 
 
+## 1.22.0, December 27, 2026
+Test version, published with Nick’s yes and before ChatGPT’s review of commit `01a9d8d`. Made-up athletes only.
+- DAWG and the Voice Log know about 2,000 exercises and drills by name.
+- The app says "shuttle runs", with a label when a player uses the old name.
+- One short alert points to 988 and 911 when someone may be in trouble. DAWG also answers being cut, playing time and stress.
+
 ## 1.21.9, December 27, 2026
 Test version, published with Nick’s yes and before ChatGPT’s review of commit `d201823`. Made-up athletes only.
 - Lifts said set by set, such as "bench 135 for 8, 145 for 6", are read right.

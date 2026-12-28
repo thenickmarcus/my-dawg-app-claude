@@ -1,8 +1,8 @@
-# MY DAWG: Claude test site, build 1.21.9
+# MY DAWG: Claude test site, build 1.22.0
 Basketball training facility with DAWG, an athlete mentor. **Not released to production.**
 
 - `main` is the public test site. Version 1.8.1 is kept on branch `checkpoint/before-directive-002`
-- Built from `my-dawg`, commit `d201823`. Every file and its fingerprint is in `version.json`. Test steps: `tester.html`. The players’ 1.7.1, to try the update from, is in `old/`
+- Built from `my-dawg`, commit `01a9d8d`. Every file and its fingerprint is in `version.json`. Test steps: `tester.html`. The players’ 1.7.1, to try the update from, is in `old/`
 - To go back to 1.15.0: put the files of commit `84878f6` back, and `sw.js` from the way-back folder of the release
 - Open: serve this folder with any web server (`python3 -m http.server`) and go to the address it prints
 - Read next: `DEVELOPMENT_STATUS.md`, `CHANGELOG.md`, `ARCHITECTURE.md`, `CHARACTER_ASSETS.md`
