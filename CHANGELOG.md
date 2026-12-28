@@ -1,6 +1,12 @@
 # Changelog (Claude development repository)
 
 
+## Pilot 1.27.0, December 28, 2026
+Built from `my-dawg`, commit `326aad5`. Published with Nick’s yes.
+- The game plan makes a workout sheet, and says which answer picked each move. Today’s plan gets one line from it.
+- It plans around sore spots, and offers no workout on a day with reported pain.
+- Solid bars at the top and bottom. The drill picks are a first draft that Nick is still reviewing.
+
 ## Pilot 1.26.0, December 28, 2026
 Built from `my-dawg`, commit `c80bf27`. Published with Nick’s yes.
 - Workout sheets to change, print and share, Coach Nick’s workout book, and training days based on what trainers do now, with sand, feet, ankles and hips.
