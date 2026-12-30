@@ -1,6 +1,13 @@
 # Changelog (Claude development repository)
 
 
+## Pilot 1.28.0, December 30, 2026
+Built from `my-dawg`, commit `ae3b77f`. Published with Nick’s yes.
+- Fixed: workout sheets and game plan answers are in the backup file. Backups made with 1.26.0 and 1.27.0 don’t hold them. Make a new one.
+- Personal Playbook: length analysis, next to drafted or undrafted players at the NBA Draft Combine, and a history the player chooses to save.
+- Eighths of an inch and centimeters.
+- “How length can help you play” is a first draft that Nick is still reviewing.
+
 ## Pilot 1.27.0, December 28, 2026
 Built from `my-dawg`, commit `326aad5`. Published with Nick’s yes.
 - The game plan makes a workout sheet, and says which answer picked each move. Today’s plan gets one line from it.
