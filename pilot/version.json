@@ -1,10 +1,10 @@
 {
  "app": "MY DAWG",
  "kind": "pilot",
- "version": "1.28.0",
- "commit": "ae3b77f219445ace760f7cdc2524eccf4e0b217b",
- "offline": "1.28.0-a42b69c12bfd",
- "made": "2026-12-30T15:45:20.909Z",
+ "version": "1.28.1",
+ "commit": "8ea5ddee10bab310d428fb8216ff38169872f54b",
+ "offline": "1.28.1-c4b8468d5430",
+ "made": "2026-12-30T20:48:41.601Z",
  "files": {
   "dawg/dawg-basketball-sm.webp": "f96d88d0a080340a0671dbd5879c2f1c90e326185b97ba4300a414bd9e83d72b",
   "dawg/dawg-basketball.webp": "01a97e1e365ed3b3878091cb4cf5b9bd76fb1b4cf8038f459f35bdfcf6518ae1",
@@ -31,14 +31,14 @@
   "dawg/facility-hall-sm.webp": "30824b976ff472adaa8ab5624d18b3eb7440fb1aadd569c88ff99d212d3b4715",
   "dawg/facility-hall.webp": "f5eb9e3c06deb0101df41b27d8a123c4f213d275d1e756764093cabd3d3dcd4e",
   "dawg/manifest.json": "7603cb3bc3c6adc8481b7fec362b5cfec553a99d41091ac4b5425b2f08a7a300",
-  "feed.json": "c2cdc54ddd321b406b0b03aa0286a61042739d8810d26ced9e0952fc1b5ebe4f",
+  "feed.json": "e074af2f7af8bfc0abec55d2d0071f7be2c8b284889d15ac53c988dafccd18c4",
   "icons/apple-touch-icon.png": "9bc3c18aa88e588abe4e417e6e4d58e3af25082eb7298dc7977d0cdf596ee990",
   "icons/icon-192.png": "00ab505ddc9907288567e4f45a526fa10499faa73618010e86501b69482e7a75",
   "icons/icon-512.png": "724bf4891fc269a66ea26c90472adb451c531cb304934fa1941978f9a3966628",
   "icons/maskable-512.png": "199c231c2cd24812615b724559cfaf873ae85c4cd036bb57c0e44f58b984e12f",
-  "index.html": "75218d217df8a051827ab9e124c78795238250f63f992b672dc3624a8796c934",
+  "index.html": "2995976f31c43ec1cf7d88711badad633efe0d4cbde3d129900bb683d31dad52",
   "manifest.webmanifest": "f6a8b668fa9d368710da7844e67554ab47ea90ee33150aa7b6acede14befc2e7",
-  "opportunities.json": "4c5708322acfd739a89cc38ceeaab162aa006fe136bcda408439a311f67e2d2a",
-  "sw.js": "976525c53def8a431a5fc70330ac971fa226f3250ec716ea16e0b389b55218d0"
+  "opportunities.json": "c1233783d00e2eb86800c5fdbd1bbc3f29dd827f67f0e62cbc86d5749f0b72a2",
+  "sw.js": "4b14e89443428a8b2cab4cde1de53e3710ffa3b77606a14407736deb235a9ef8"
  }
 }

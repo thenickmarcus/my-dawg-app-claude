@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "items": [
   {
    "id": "joust27",
@@ -1745,12 +1745,12 @@
     "INT"
    ],
    "place": "Carleton University, Ottawa, Canada",
-   "when": "July 2027. Exact days not posted",
+   "when": "July 2027. Exact days due in early 2027",
    "starts": "2027-07-01",
    "ends": "2027-07-31",
    "deadline": null,
    "who": "Ages 18–28",
-   "cost": "Not listed",
+   "cost": "$475 Canadian plus tax, or $725 Canadian plus tax with housing and meals. No refund rule is listed",
    "what": "Three days with European coaches and the Carleton Ravens staff.",
    "step": "Check that your passport is ready. Ask which teams and scouts came last year before you pay. No event can promise a contract.",
    "url": "https://europrobasket.com/programs/canada-global-id-camp/",
@@ -2071,6 +2071,289 @@
    "seen": "The organizer says coaches from high-academic colleges. No schools are named",
    "status": "watch",
    "added": "2026-12-23",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "eslatl27",
+   "title": "Eurobasket Summer League, Atlanta",
+   "states": [
+    "US"
+   ],
+   "place": "Tracey Wyatt Recreation Center, College Park, GA",
+   "when": "April 10–11, 2027",
+   "starts": "2027-04-10",
+   "ends": "2027-04-11",
+   "deadline": "2027-03-10",
+   "who": "College players who are finishing, and pros. They screen players",
+   "cost": "$475 by March 10, then $575. No refunds. Hotel is extra",
+   "what": "Two days of games, with film and stats.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract. In college? Ask your compliance office first.",
+   "url": "https://www.eurobasketsummerleague.com/camp/Atlanta",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Teams are coached by international scouts, coaches or Eurobasket staff",
+   "status": "open",
+   "added": "2026-12-25",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "eslcolw27",
+   "title": "Eurobasket Summer League women’s camp, Columbus",
+   "states": [
+    "US"
+   ],
+   "place": "Columbus Africentric Early College, Columbus, OH",
+   "when": "April 2–4, 2027",
+   "starts": "2027-04-02",
+   "ends": "2027-04-04",
+   "deadline": "2026-12-31",
+   "who": "Women who are finishing college, and pros. They screen players",
+   "cost": "$250 to $525 for one to three days before January 1, then $300 to $600. No refunds. Hotel is extra",
+   "what": "Up to three days of games, with film and stats, on Women’s Final Four weekend.",
+   "step": "Ask which teams and scouts came last year before you pay. No event can promise a contract. In college? Ask your compliance office first.",
+   "url": "https://www.eurobasketsummerleague.com/camp/Columbus?women=1",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Teams are coached by international scouts, coaches or Eurobasket staff",
+   "status": "open",
+   "added": "2026-12-25",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "provgw27",
+   "title": "Providence women’s basketball elite camp",
+   "states": [
+    "RI"
+   ],
+   "place": "Providence College, Providence, RI",
+   "when": "2027 date not posted. In 2026 it was August 1",
+   "starts": null,
+   "ends": "2027-08-31",
+   "deadline": null,
+   "who": "The 2026 camp was for players entering grades 8–12. Check the 2027 rule",
+   "cost": "Not listed",
+   "what": "A one-day camp run by a Division I head coach.",
+   "step": "Watch the page this spring for the 2027 date. Ask the price and the refund rule before you pay.",
+   "url": "https://friars.com/news/2026/3/11/womens-basketball-erin-batth-basketball-camp-dates-released",
+   "kind": "College camp",
+   "entry": "solo",
+   "seen": "Providence women’s head coach Erin Batth, who runs the camp",
+   "status": "watch",
+   "added": "2026-12-25",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "epbm27",
+   "title": "EuroProBasket men’s pro program",
+   "states": [
+    "EU"
+   ],
+   "place": "Valencia, Spain",
+   "when": "January 6 to March 7, or August 8 to December 20, 2027. Stay 3 weeks or longer",
+   "starts": "2027-01-06",
+   "ends": "2027-12-20",
+   "deadline": null,
+   "who": "Men, ages 18–33",
+   "cost": "3 weeks: €1,100, or €2,100 with a hotel. Longer stays cost more. Flights, lunch, dinner and medical insurance are extra. No refund rule is listed",
+   "what": "Two practices a day, plus games on film.",
+   "step": "Check passport and visa rules early. Ask which teams and scouts came last year before you pay. No event can promise a contract. In college? Ask your compliance office first.",
+   "url": "https://europrobasket.com/programs/euro-professional-program/",
+   "kind": "Europe",
+   "entry": "solo",
+   "seen": "European coaches, general managers, agents and scouts",
+   "status": "open",
+   "added": "2026-12-25",
+   "levels": [
+    "College",
+    "Pro"
+   ]
+  },
+  {
+   "id": "phenomms27",
+   "title": "Phenom Hoops Middle School Elite Camp",
+   "states": [
+    "US"
+   ],
+   "place": "Rise Indoor Sports, Bermuda Run, NC",
+   "when": "January 23, 2027",
+   "starts": "2027-01-23",
+   "ends": "2027-01-23",
+   "deadline": null,
+   "who": "Boys in grades 5–8 (classes of 2031 to 2034)",
+   "cost": "$165. No refund rule is listed",
+   "what": "A one-day camp where you play in front of a scouting service. Players get an evaluation.",
+   "step": "Space is limited. Before you pay, ask about refunds and which scouts and coaches came last year.",
+   "url": "https://www.phenomhoopreport.com/phenom-middle-school-elite-camp/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The Phenom Hoops scouting staff. The page does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school"
+   ]
+  },
+  {
+   "id": "phenomexp27",
+   "title": "Phenom Hoops Exposure Camp",
+   "states": [
+    "US"
+   ],
+   "place": "Rise Indoor Sports, Bermuda Run, NC",
+   "when": "September 19, 2027",
+   "starts": "2027-09-19",
+   "ends": "2027-09-19",
+   "deadline": null,
+   "who": "Boys, ages 13U to 17U",
+   "cost": "$165. No refund rule is listed",
+   "what": "A one-day camp run by a scouting service. It has published player evaluations from past camps.",
+   "step": "Watch the calendar for sign-up. Before you pay, ask about refunds and which scouts and coaches came last year.",
+   "url": "https://www.phenomhoopreport.com/phenom-hoops-2027-calendar/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "Phenom Hoops, which writes player evaluations. The calendar does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "phenomamg27",
+   "title": "Phenom America Girls Nationals",
+   "states": [
+    "US"
+   ],
+   "place": "Alliant International University, San Diego, CA",
+   "when": "August 5–8, 2027",
+   "starts": "2027-08-05",
+   "ends": "2027-08-08",
+   "deadline": null,
+   "who": "Girls going into grades 3–12, plus unsigned seniors in the class of 2027. Invited players only",
+   "cost": "$599 for grade 8 and up. The price for younger players is not listed. No refunds. Travel is extra",
+   "what": "Five games over four days, plus a written player evaluation.",
+   "step": "Ask for an invite on the page. The balance is due 45 days before the camp. Before you pay, ask which scouts and coaches came last year.",
+   "url": "https://phenomamerica.com/2027-girls-nationals/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page says national scouting services cover it, but does not name them. It does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "phenomamb127",
+   "title": "Phenom America Boys Nationals, Session 1",
+   "states": [
+    "US"
+   ],
+   "place": "Alliant International University, San Diego, CA",
+   "when": "July 22–25, 2027",
+   "starts": "2027-07-22",
+   "ends": "2027-07-25",
+   "deadline": null,
+   "who": "Boys going into grades 3–12, plus unsigned seniors in the class of 2027. Invited players only",
+   "cost": "$599 for grade 8 and up. The price for younger players is not listed. No refunds. Travel is extra",
+   "what": "Six games over four days, plus a written player evaluation.",
+   "step": "Ask for an invite on the page. The page says to pay 60 days before the camp. Before you pay, ask which scouts and coaches came last year.",
+   "url": "https://phenomamerica.com/2027-boys-nationals-session-1/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page says national scouting services cover it, but does not name them. It does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "phenomamb227",
+   "title": "Phenom America Boys Nationals, Session 2",
+   "states": [
+    "US"
+   ],
+   "place": "Alliant International University, San Diego, CA",
+   "when": "July 29–August 1, 2027",
+   "starts": "2027-07-29",
+   "ends": "2027-08-01",
+   "deadline": null,
+   "who": "Boys going into grades 3–12, plus unsigned seniors in the class of 2027. Invited players only",
+   "cost": "$599 for grade 8 and up. The price for younger players is not listed. No refunds. Travel is extra",
+   "what": "Six games over four days, plus a written player evaluation.",
+   "step": "Ask for an invite on the page. The page says to pay 60 days before the camp. Before you pay, ask which scouts and coaches came last year.",
+   "url": "https://phenomamerica.com/2027-boys-nationals-session-2/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The page says national scouting services cover it, but does not name them. It does not say college coaches attend.",
+   "status": "open",
+   "added": "2026-12-28",
+   "levels": [
+    "Middle school",
+    "High school"
+   ]
+  },
+  {
+   "id": "pacesetter27",
+   "title": "Pacesetter Top 100 Expo",
+   "states": [
+    "US"
+   ],
+   "place": "College of St. Benedict, St. Joseph, MN",
+   "when": "July 1, 2027. Part of the page still says 2026, so confirm the date",
+   "starts": "2027-07-01",
+   "ends": "2027-07-01",
+   "deadline": "2027-06-04",
+   "who": "Top boys and girls from Minnesota in each class. First 80 boys and 80 girls",
+   "cost": "Not listed",
+   "what": "A one-day showcase of games for Minnesota players.",
+   "step": "Invites go to head coaches in late March. Ask the organizer if players from other states can enter before you make plans.",
+   "url": "https://www.pacesettersports.net/top-100-expos/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "College coaches are invited. Minnesota Basketball News staff evaluate players.",
+   "status": "watch",
+   "added": "2026-12-28",
+   "levels": [
+    "High school"
+   ]
+  },
+  {
+   "id": "getbuckets27",
+   "title": "Get Buckets individual recruiting events",
+   "states": [
+    "US"
+   ],
+   "place": "Florida. Towns not listed",
+   "when": "Three events in 2027. Dates not posted",
+   "starts": null,
+   "ends": "2027-12-31",
+   "deadline": null,
+   "who": "Individual players. Grades are not listed, so ask first",
+   "cost": "$95, or $145 if you sign up the week of the event. No refund rule is listed",
+   "what": "Games for players who sign up on their own.",
+   "step": "Sign-up closes two weeks before each event. Before you pay, ask for the date, the refund rule and which coaches came last year.",
+   "url": "https://www.getbucketsshowcase.com/",
+   "kind": "Showcase",
+   "entry": "solo",
+   "seen": "The organizer says college coaches attend, with 10 or more colleges at each event.",
+   "status": "watch",
+   "added": "2026-12-28",
    "levels": [
     "High school"
    ]
